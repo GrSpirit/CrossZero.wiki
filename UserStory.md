@@ -2,7 +2,7 @@
 
 ## Start program
 _User starts up the program_
-User is able to select mode: Single, Multi-player 
+- [ ] User is able to select mode: Single, Multi-player 
 
 ___
 ## Single mode
